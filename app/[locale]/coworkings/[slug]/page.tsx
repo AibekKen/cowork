@@ -59,6 +59,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
         'ru': `/ru/coworkings/${coworking.slug}`,
         'kk': `/kk/coworkings/${coworking.slug}`,
         'en': `/en/coworkings/${coworking.slug}`,
+        'x-default': `/ru/coworkings/${coworking.slug}`,
       }
     }
   };
@@ -98,7 +99,10 @@ export default async function CoworkingPage({ params }: { params: Promise<{ loca
     ...(contactPhone ? { telephone: `+${contactPhone}` } : {}),
     ...(coworking.isFree
       ? { isAccessibleForFree: true, openingHours: 'Mo-Su 00:00-23:59' }
-      : { priceRange: `${coworking.priceFrom} KZT - ${coworking.priceMeetingRoom} KZT` }),
+      // Day price only; 0 means "on request", so there is nothing to state.
+      : Number(coworking.priceFrom) > 0
+        ? { priceRange: `${coworking.priceFrom}+ KZT` }
+        : {}),
   };
 
   return (
