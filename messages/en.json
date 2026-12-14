@@ -14,7 +14,12 @@
     "rights": "All rights reserved.",
     "disclaimer": "All information about coworking spaces (prices, services, photos) presented on the platform is for informational purposes and can be changed by the space owners. Please verify the final conditions and current costs directly with the administrators when booking.",
     "for_owners_title": "For Owners",
-    "for_owners_text": "Want to add your coworking space or update information? Contact us:"
+    "for_owners_text": "Want to add your coworking space or update information? Contact us:",
+    "other_projects": "Other projects",
+    "project_studio": "AI for business: automation, chatbots and local models",
+    "project_ai": "A corporate AI assistant inside your own infrastructure",
+    "project_jasyr": "Free tool that hides personal data in documents before you send them to AI",
+    "project_senim": "Find specialists through people you trust"
   },
   "Home": {
     "hero_title_1": "Coworkings and meeting",

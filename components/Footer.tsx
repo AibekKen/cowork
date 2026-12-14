@@ -3,6 +3,14 @@ import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/routing';
 import Script from 'next/script';
 
+// Aibek's other projects, linked from every page footer.
+const OTHER_PROJECTS = [
+  { key: 'studio', href: 'https://kenzcore.com/', name: 'kenzcore AI Studio' },
+  { key: 'ai', href: 'https://ai.kenzcore.com/', name: 'Kenzcore AI' },
+  { key: 'jasyr', href: 'https://jasyr.app/', name: 'Jasyr' },
+  { key: 'senim', href: 'https://www.senim.online/', name: 'Senim' },
+] as const;
+
 export default function Footer() {
   const t = useTranslations('Footer');
   
@@ -33,6 +41,19 @@ export default function Footer() {
               <li><a href="mailto:kenzcorestudio@gmail.com" className="text-emerald-500 hover:underline">kenzcorestudio@gmail.com</a></li>
             </ul>
           </div>
+        </div>
+        <div className="border-t border-gray-200 mt-8 pt-8">
+          <h4 className="font-bold text-gray-900 mb-4">{t('other_projects')}</h4>
+          <ul className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 text-sm">
+            {OTHER_PROJECTS.map((p) => (
+              <li key={p.key}>
+                <a href={p.href} target="_blank" rel="noopener" className="text-emerald-500 font-medium hover:underline">
+                  {p.name}
+                </a>
+                <p className="text-gray-500 mt-1">{t(`project_${p.key}`)}</p>
+              </li>
+            ))}
+          </ul>
         </div>
         <div className="border-t border-gray-200 mt-8 pt-8 flex flex-col items-center text-center text-gray-500">
           <p className="max-w-3xl mb-4 text-xs text-gray-400">
