@@ -68,11 +68,11 @@ export default function Footer() {
             
             <div className="flex items-center gap-4">
               {/* ZERO.kz */}
-              <span id="_zero_75625">
+              <span id="_zero_75717">
                 <noscript>
-                  <a href="https://zero.kz/?s=75625" target="_blank" rel="noopener noreferrer">
+                  <a href="https://zero.kz/?s=75717" target="_blank" rel="noopener noreferrer">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src="https://c.zero.kz/z.png?u=75625" width="88" height="31" alt="ZERO.kz" />
+                    <img src="https://c.zero.kz/z.png?u=75717" width="88" height="31" alt="ZERO.kz" />
                   </a>
                 </noscript>
               </span>
@@ -89,7 +89,7 @@ export default function Footer() {
       <Script id="zero-kz" strategy="afterInteractive" dangerouslySetInnerHTML={{
         __html: `
           var _zero_kz_ = _zero_kz_ || [];
-          _zero_kz_.push(['id', 75625]);
+          _zero_kz_.push(['id', 75717]);
           _zero_kz_.push(['type', 1]);
           // The site is a single-page app: links change the URL without a full
           // page load. url_watcher makes ZERO.kz count each of those page views.
