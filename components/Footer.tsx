@@ -69,6 +69,9 @@ export default function Footer() {
           var _zero_kz_ = _zero_kz_ || [];
           _zero_kz_.push(['id', 75625]);
           _zero_kz_.push(['type', 1]);
+          // The site is a single-page app: links change the URL without a full
+          // page load. url_watcher makes ZERO.kz count each of those page views.
+          _zero_kz_.push(['url_watcher', 1000]);
 
           (function () {
             var a = document.getElementsByTagName('script')[0],

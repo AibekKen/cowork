@@ -11,9 +11,24 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'Home' });
+  const title = t('meta_title');
+  const description = t('meta_description');
   return {
-    title: t('seo_title_1'),
-    description: t('seo_p1')
+    title,
+    description,
+    alternates: {
+      canonical: `/${locale}`,
+      languages: Object.fromEntries(routing.locales.map((l) => [l, `/${l}`])),
+    },
+    openGraph: {
+      title,
+      description,
+      url: `https://space.kenzcore.com/${locale}`,
+      siteName: 'Kenzcore Space',
+      images: [{ url: '/og-image.jpg', width: 1200, height: 630 }],
+      locale: locale === 'en' ? 'en_US' : locale === 'kk' ? 'kk_KZ' : 'ru_KZ',
+      type: 'website',
+    },
   };
 }
 

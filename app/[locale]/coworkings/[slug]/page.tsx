@@ -93,11 +93,6 @@ export default async function CoworkingPage({ params }: { params: Promise<{ loca
     url: `https://space.kenzcore.com/${locale}/coworkings/${coworking.slug}`,
     telephone: `+${coworking.whatsappNumber}`,
     priceRange: `${coworking.priceFrom} KZT - ${coworking.priceMeetingRoom} KZT`,
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: coworking.rating,
-      reviewCount: 50,
-    },
   };
 
   return (
