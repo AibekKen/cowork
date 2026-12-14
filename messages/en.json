@@ -78,6 +78,8 @@
     "wa_alert": "The specified prices are for informational purposes. The final cost and availability of free spaces are confirmed by the coworking itself.",
     "open_2gis": "Open in 2GIS",
     "open_google": "Route on Google Maps",
-    "wa_message": "Hello! I am interested in the {name} coworking. Could you tell me if there are any free spots for today and if the prices are up to date?"
+    "wa_message": "Hello! I am interested in the {name} coworking. Could you tell me if there are any free spots for today and if the prices are up to date?",
+    "day_from": "Day from",
+    "meeting_from": "Meeting room from"
   }
 }
