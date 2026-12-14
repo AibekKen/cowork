@@ -268,7 +268,7 @@ export default async function CoworkingPage({ params }: { params: Promise<{ loca
                       </p>
                     </>
                   ) : coworking.phone ? (
-                    <CallButton phone={coworking.phone} title={t('call')} fullWidth />
+                    <CallButton phone={coworking.phone} coworkingName={coworking.name} title={t('call')} fullWidth />
                   ) : null}
                 </div>
               </div>
@@ -314,7 +314,7 @@ export default async function CoworkingPage({ params }: { params: Promise<{ loca
             className="py-3.5 text-base shadow-emerald-500/25 shadow-lg"
           />
         ) : coworking.phone ? (
-          <CallButton phone={coworking.phone} title={t('call')} fullWidth className="py-3.5 text-base shadow-emerald-500/25 shadow-lg" />
+          <CallButton phone={coworking.phone} coworkingName={coworking.name} title={t('call')} fullWidth className="py-3.5 text-base shadow-emerald-500/25 shadow-lg" />
         ) : null}
       </div>
     </>

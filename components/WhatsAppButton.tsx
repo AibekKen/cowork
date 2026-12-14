@@ -1,6 +1,7 @@
 'use client';
 
 import { MessageCircle } from 'lucide-react';
+import { reachContactGoal } from '@/utils/analytics';
 
 interface WhatsAppButtonProps {
   number: string;
@@ -8,7 +9,7 @@ interface WhatsAppButtonProps {
   className?: string;
   fullWidth?: boolean;
   title?: string;
-  coworkingName?: string;
+  coworkingName: string;
 }
 
 export default function WhatsAppButton({ 
@@ -21,20 +22,12 @@ export default function WhatsAppButton({
 }: WhatsAppButtonProps) {
   const url = `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
 
-  const handleClick = () => {
-    if (typeof window !== 'undefined' && (window as any).ym) {
-      (window as any).ym(111045873, 'reachGoal', 'whatsapp_click', {
-        coworkingName: coworkingName || 'Unknown'
-      });
-    }
-  };
-
   return (
     <a
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      onClick={handleClick}
+      onClick={() => reachContactGoal('whatsapp_click', coworkingName)}
       className={`
         inline-flex items-center justify-center gap-2 
         bg-emerald-500 hover:bg-emerald-600 text-white 

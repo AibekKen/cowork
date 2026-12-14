@@ -1,16 +1,21 @@
+'use client';
+
 import { Phone } from 'lucide-react';
+import { reachContactGoal } from '@/utils/analytics';
 
 interface CallButtonProps {
   phone: string;
   title: string;
   className?: string;
   fullWidth?: boolean;
+  coworkingName: string;
 }
 
-export default function CallButton({ phone, title, className = '', fullWidth = false }: CallButtonProps) {
+export default function CallButton({ phone, title, className = '', fullWidth = false, coworkingName }: CallButtonProps) {
   return (
     <a
       href={`tel:+${phone}`}
+      onClick={() => reachContactGoal('call_click', coworkingName)}
       className={`
         inline-flex items-center justify-center gap-2
         bg-emerald-500 hover:bg-emerald-600 text-white

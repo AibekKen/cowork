@@ -134,9 +134,10 @@ export default function CoworkingCard({ coworking }: CoworkingCardProps) {
                 message={t('wa_message', { name: coworking.name })}
                 className="!px-3 flex-[0.3]"
                 title={t('whatsapp')}
+                coworkingName={coworking.name}
               />
             ) : coworking.phone ? (
-              <CallButton phone={coworking.phone} title={t('call')} className="!px-3 flex-[0.3]" />
+              <CallButton phone={coworking.phone} coworkingName={coworking.name} title={t('call')} className="!px-3 flex-[0.3]" />
             ) : null}
           </div>
         </div>
