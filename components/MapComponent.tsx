@@ -136,7 +136,13 @@ export default function MapComponent({
               </div>
               <h3 className="font-bold text-base mb-1 text-center">{coworking.name}</h3>
               <p className="text-xs text-gray-500 mb-1 text-center line-clamp-1">{(coworking.address as any)['ru'] || coworking.address}</p>
-              <p className="text-xs text-gray-900 font-medium mb-3 text-center">{coworking.priceFrom} ₸/день</p>
+              <p className="text-xs text-gray-900 font-medium mb-3 text-center">
+                {coworking.isFree
+                  ? t('free')
+                  : Number(coworking.priceFrom) > 0
+                    ? `${Number(coworking.priceFrom).toLocaleString('ru-RU')} ₸/день`
+                    : t('on_request')}
+              </p>
               <Link 
                 href={`/coworkings/${coworking.slug}`}
                 className="block w-full text-center bg-gray-100 hover:bg-gray-200 !text-gray-900 rounded-md py-1.5 text-sm font-bold transition-colors mb-2 shadow-sm"

@@ -24,4 +24,8 @@ export interface Coworking {
   photos: string[];
   amenities: LocalizedString[];
   rating: number;
+  /** Бесплатное пространство (например, городская библиотека) */
+  isFree?: boolean;
+  /** Телефон для звонка, если у места нет WhatsApp */
+  phone?: string;
 }

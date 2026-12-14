@@ -29,6 +29,7 @@ export function filterCoworkings(filter?: CoworkingFilter, sort?: 'day' | 'meeti
     if (filter.maxDayPrice !== undefined && !(c.priceFrom > 0 && c.priceFrom <= filter.maxDayPrice)) return false;
     if (filter.meetingRoom && !hasMeetingRoom(c)) return false;
     if (filter.district && c.district.ru !== filter.district) return false;
+    if (filter.free !== undefined && Boolean(c.isFree) !== filter.free) return false;
     return true;
   });
 

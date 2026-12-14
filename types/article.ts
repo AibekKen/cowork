@@ -12,6 +12,8 @@ export interface CoworkingFilter {
   meetingRoom?: boolean;
   // Russian district name, e.g. 'Алмалинский район'.
   district?: string;
+  // true: only free places (city libraries); false: only paid coworkings.
+  free?: boolean;
 }
 
 export type ArticleBlock =

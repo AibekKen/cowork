@@ -4,6 +4,7 @@ import { useTranslations, useLocale } from 'next-intl';
 import { Link } from '@/i18n/routing';
 import { Coworking, LocalizedString } from '@/types/coworking';
 import WhatsAppButton from './WhatsAppButton';
+import CallButton from './CallButton';
 
 interface CoworkingCardProps {
   coworking: Coworking & { distance?: number };
@@ -99,13 +100,16 @@ export default function CoworkingCard({ coworking }: CoworkingCardProps) {
           <div className="flex items-center justify-between mb-4">
             <div className="flex flex-col">
               <span className="text-gray-500 text-xs uppercase tracking-wider font-semibold">{t('day_from')}</span>
-              {Number(coworking.priceFrom) > 0 ? (
+              {coworking.isFree ? (
+                <span className="text-xl font-extrabold text-emerald-600">{t('free')}</span>
+              ) : Number(coworking.priceFrom) > 0 ? (
                 <span className="text-xl font-extrabold text-gray-900">{Number(coworking.priceFrom).toLocaleString('ru-RU')} <span className="text-sm font-medium text-gray-500">{t('currency')}</span></span>
               ) : (
                 <span className="text-lg font-bold text-gray-900">{t('on_request')}</span>
               )}
             </div>
             
+            {!coworking.isFree && (
             <div className="flex flex-col items-end">
               <span className="text-gray-500 text-xs uppercase tracking-wider font-semibold">{t('meeting_from')}</span>
               {Number(coworking.priceMeetingRoom) > 0 ? (
@@ -114,6 +118,7 @@ export default function CoworkingCard({ coworking }: CoworkingCardProps) {
                 <span className="text-lg font-bold text-gray-900">{t('on_request')}</span>
               )}
             </div>
+            )}
           </div>
           
           <div className="flex gap-2">
@@ -123,12 +128,16 @@ export default function CoworkingCard({ coworking }: CoworkingCardProps) {
             >
               {t('details')}
             </Link>
-            <WhatsAppButton 
-              number={coworking.whatsappNumber} 
-              message={t('wa_message', { name: coworking.name })}
-              className="!px-3 flex-[0.3]"
-              title={t('whatsapp')}
-            />
+            {coworking.whatsappNumber ? (
+              <WhatsAppButton 
+                number={coworking.whatsappNumber} 
+                message={t('wa_message', { name: coworking.name })}
+                className="!px-3 flex-[0.3]"
+                title={t('whatsapp')}
+              />
+            ) : coworking.phone ? (
+              <CallButton phone={coworking.phone} title={t('call')} className="!px-3 flex-[0.3]" />
+            ) : null}
           </div>
         </div>
       </div>

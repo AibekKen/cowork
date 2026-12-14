@@ -463,7 +463,7 @@
       "lng": 76.84
     },
     "priceFrom": 2500,
-    "priceMeetingRoom": 2500 ,
+    "priceMeetingRoom": 2500,
     "whatsappNumber": "77477273030",
     "photos": [
       "/laptop1.jpg",
@@ -548,5 +548,325 @@
       }
     ],
     "rating": 4.7
+  },
+  {
+    "id": "12",
+    "slug": "alatau-creative-hub",
+    "name": "Alatau Creative Hub",
+    "description": {
+      "ru": "Круглосуточная городская библиотека с коворкинг-зоной и арт-центром в микрорайоне Нуркент.",
+      "kk": "Нұркент шағын ауданындағы коворкинг аймағы мен арт-орталығы бар тәулік бойы жұмыс істейтін қалалық кітапхана.",
+      "en": "A 24/7 city library with a coworking area and an art centre in Nurkent microdistrict."
+    },
+    "fullDescription": {
+      "ru": "Alatau Creative Hub входит в сеть «Библиотеки Алматы» и объединяет библиотеку, коворкинг-зону и арт-центр. Здесь есть столы с розетками и бесплатный интернет. Работает круглосуточно, санитарный день — последний четверг месяца. Вход по читательскому билету: его оформляют по удостоверению личности и номеру телефона. После 21:00 в библиотеке могут оставаться только взрослые.",
+      "kk": "Alatau Creative Hub «Алматы кітапханалары» желісіне кіреді және кітапхананы, коворкинг аймағын және арт-орталықты біріктіреді. Мұнда розеткасы бар үстелдер мен тегін интернет бар. Тәулік бойы жұмыс істейді, санитарлық күн — айдың соңғы бейсенбісі. Кіру оқырман билеті бойынша: оны жеке куәлік пен телефон нөмірі арқылы рәсімдейді. 21:00-ден кейін кітапханада тек ересектер қала алады.",
+      "en": "Alatau Creative Hub is part of the Almaty Libraries network and combines a library, a coworking area and an art centre. There are desks with power outlets and free internet. Open 24/7; closed for cleaning on the last Thursday of the month. Entry with a library card, issued with an ID and a phone number. After 9 pm only adults may stay."
+    },
+    "address": {
+      "ru": "мкр. Нуркент, 5/11, Алматы",
+      "kk": "Нұркент ш/а, 5/11, Алматы",
+      "en": "5/11 Nurkent microdistrict, Almaty"
+    },
+    "district": {
+      "ru": "Алатауский район",
+      "kk": "Алатау ауданы",
+      "en": "Alatau district"
+    },
+    "coordinates": {
+      "lat": 43.26102,
+      "lng": 76.817078
+    },
+    "priceFrom": 0,
+    "priceMeetingRoom": 0,
+    "whatsappNumber": "",
+    "phone": "77754178504",
+    "isFree": true,
+    "photos": [
+      "/places/alatau-creative-hub.jpg"
+    ],
+    "amenities": [
+      {
+        "ru": "Доступ 24/7",
+        "kk": "Тәулік бойы қолжетімділік",
+        "en": "24/7 Access"
+      },
+      {
+        "ru": "Бесплатный Wi-Fi",
+        "kk": "Тегін Wi-Fi",
+        "en": "Free Wi-Fi"
+      },
+      {
+        "ru": "Коворкинг-зона",
+        "kk": "Коворкинг аймағы",
+        "en": "Coworking area"
+      },
+      {
+        "ru": "Розетки у столов",
+        "kk": "Үстелдердегі розеткалар",
+        "en": "Outlets at desks"
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "id": "13",
+    "slug": "biblioteka-rozybakieva",
+    "name": "Библиотека на Розыбакиева, 247/7",
+    "description": {
+      "ru": "Круглосуточный филиал городских библиотек с зонами для групповой работы, рядом с ТРЦ MEGA.",
+      "kk": "MEGA сауда орталығының жанындағы топтық жұмысқа арналған аймақтары бар тәулік бойы жұмыс істейтін қалалық кітапхана филиалы.",
+      "en": "A 24/7 branch of the city libraries with group work areas, near MEGA mall."
+    },
+    "fullDescription": {
+      "ru": "Филиал сети «Библиотеки Алматы» в ЖК «Вавилон». В библиотеке есть пространства для групповых проектов и встреч. Работает круглосуточно, санитарный день — последний четверг месяца. Вход по читательскому билету: его оформляют по удостоверению личности и номеру телефона. После 21:00 в библиотеке могут оставаться только взрослые.",
+      "kk": "«Вавилон» ТК-дегі «Алматы кітапханалары» желісінің филиалы. Кітапханада топтық жобалар мен кездесулерге арналған кеңістіктер бар. Тәулік бойы жұмыс істейді, санитарлық күн — айдың соңғы бейсенбісі. Кіру оқырман билеті бойынша: оны жеке куәлік пен телефон нөмірі арқылы рәсімдейді. 21:00-ден кейін кітапханада тек ересектер қала алады.",
+      "en": "A branch of the Almaty Libraries network in the Vavilon residential complex, with spaces for group projects and meetings. Open 24/7; closed for cleaning on the last Thursday of the month. Entry with a library card, issued with an ID and a phone number. After 9 pm only adults may stay."
+    },
+    "address": {
+      "ru": "ул. Розыбакиева, 247, блок 7, Алматы",
+      "kk": "Розыбакиев көш., 247, 7-блок, Алматы",
+      "en": "247 Rozybakiev St, block 7, Almaty"
+    },
+    "district": {
+      "ru": "Бостандыкский район",
+      "kk": "Бостандық ауданы",
+      "en": "Bostandyk district"
+    },
+    "coordinates": {
+      "lat": 43.204671,
+      "lng": 76.892604
+    },
+    "priceFrom": 0,
+    "priceMeetingRoom": 0,
+    "whatsappNumber": "",
+    "phone": "77273387770",
+    "isFree": true,
+    "photos": [
+      "/places/biblioteka-rozybakieva.jpg"
+    ],
+    "amenities": [
+      {
+        "ru": "Доступ 24/7",
+        "kk": "Тәулік бойы қолжетімділік",
+        "en": "24/7 Access"
+      },
+      {
+        "ru": "Зоны для групповой работы",
+        "kk": "Топтық жұмыс аймақтары",
+        "en": "Group work areas"
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "id": "14",
+    "slug": "biblioteka-auezova",
+    "name": "Библиотека им. Мухтара Ауэзова",
+    "description": {
+      "ru": "Круглосуточная городская библиотека на проспекте Абая.",
+      "kk": "Абай даңғылындағы тәулік бойы жұмыс істейтін қалалық кітапхана.",
+      "en": "A 24/7 city library on Abay Avenue."
+    },
+    "fullDescription": {
+      "ru": "Библиотека сети «Библиотеки Алматы», с 2024 года работает круглосуточно. Работает круглосуточно, санитарный день — последний четверг месяца. Вход по читательскому билету: его оформляют по удостоверению личности и номеру телефона. После 21:00 в библиотеке могут оставаться только взрослые.",
+      "kk": "«Алматы кітапханалары» желісінің кітапханасы, 2024 жылдан бастап тәулік бойы жұмыс істейді. Тәулік бойы жұмыс істейді, санитарлық күн — айдың соңғы бейсенбісі. Кіру оқырман билеті бойынша: оны жеке куәлік пен телефон нөмірі арқылы рәсімдейді. 21:00-ден кейін кітапханада тек ересектер қала алады.",
+      "en": "A library of the Almaty Libraries network, open around the clock since 2024. Open 24/7; closed for cleaning on the last Thursday of the month. Entry with a library card, issued with an ID and a phone number. After 9 pm only adults may stay."
+    },
+    "address": {
+      "ru": "пр. Абая, 141, Алматы",
+      "kk": "Абай даңғ., 141, Алматы",
+      "en": "141 Abay Ave, Almaty"
+    },
+    "district": {
+      "ru": "Алмалинский район",
+      "kk": "Алмалы ауданы",
+      "en": "Almaly district"
+    },
+    "coordinates": {
+      "lat": 43.23962,
+      "lng": 76.897326
+    },
+    "priceFrom": 0,
+    "priceMeetingRoom": 0,
+    "whatsappNumber": "",
+    "phone": "77273387779",
+    "isFree": true,
+    "photos": [
+      "/places/biblioteka-auezova.jpg"
+    ],
+    "amenities": [
+      {
+        "ru": "Доступ 24/7",
+        "kk": "Тәулік бойы қолжетімділік",
+        "en": "24/7 Access"
+      },
+      {
+        "ru": "Читальный зал",
+        "kk": "Оқу залы",
+        "en": "Reading room"
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "id": "15",
+    "slug": "biblioteka-zhambyla",
+    "name": "Юношеская библиотека им. Жамбыла",
+    "description": {
+      "ru": "Круглосуточная городская юношеская библиотека с тихой зоной и зоной для обсуждений.",
+      "kk": "Тыныш аймағы мен талқылау аймағы бар тәулік бойы жұмыс істейтін қалалық жасөспірімдер кітапханасы.",
+      "en": "A 24/7 city youth library with a quiet zone and a zone for discussions."
+    },
+    "fullDescription": {
+      "ru": "Городская юношеская библиотека им. Жамбыла входит в сеть «Библиотеки Алматы». Здесь есть тихая зона для чтения и активная зона для групповых обсуждений. Работает круглосуточно, санитарный день — последний четверг месяца. Вход по читательскому билету: его оформляют по удостоверению личности и номеру телефона. После 21:00 в библиотеке могут оставаться только взрослые.",
+      "kk": "Жамбыл атындағы қалалық жасөспірімдер кітапханасы «Алматы кітапханалары» желісіне кіреді. Мұнда оқуға арналған тыныш аймақ және топтық талқылауға арналған белсенді аймақ бар. Тәулік бойы жұмыс істейді, санитарлық күн — айдың соңғы бейсенбісі. Кіру оқырман билеті бойынша: оны жеке куәлік пен телефон нөмірі арқылы рәсімдейді. 21:00-ден кейін кітапханада тек ересектер қала алады.",
+      "en": "The Zhambyl City Youth Library is part of the Almaty Libraries network. It has a quiet zone for reading and an active zone for group discussions. Open 24/7; closed for cleaning on the last Thursday of the month. Entry with a library card, issued with an ID and a phone number. After 9 pm only adults may stay."
+    },
+    "address": {
+      "ru": "пр. Назарбаева, 43, Алматы",
+      "kk": "Назарбаев даңғ., 43, Алматы",
+      "en": "43 Nazarbayev Ave, Almaty"
+    },
+    "district": {
+      "ru": "Алмалинский район",
+      "kk": "Алмалы ауданы",
+      "en": "Almaly district"
+    },
+    "coordinates": {
+      "lat": 43.26888,
+      "lng": 76.944641
+    },
+    "priceFrom": 0,
+    "priceMeetingRoom": 0,
+    "whatsappNumber": "",
+    "phone": "77272711424",
+    "isFree": true,
+    "photos": [
+      "/places/biblioteka-zhambyla.jpg"
+    ],
+    "amenities": [
+      {
+        "ru": "Доступ 24/7",
+        "kk": "Тәулік бойы қолжетімділік",
+        "en": "24/7 Access"
+      },
+      {
+        "ru": "Тихая зона",
+        "kk": "Тыныш аймақ",
+        "en": "Quiet zone"
+      },
+      {
+        "ru": "Зона для групповой работы",
+        "kk": "Топтық жұмыс аймағы",
+        "en": "Group work area"
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "id": "16",
+    "slug": "biblioteka-chekhova",
+    "name": "Центральная городская библиотека им. Чехова",
+    "description": {
+      "ru": "Круглосуточная центральная городская библиотека на улице Гоголя.",
+      "kk": "Гоголь көшесіндегі тәулік бойы жұмыс істейтін орталық қалалық кітапхана.",
+      "en": "The 24/7 Central City Library on Gogol Street."
+    },
+    "fullDescription": {
+      "ru": "Центральная библиотека сети «Библиотеки Алматы». Здесь есть читальный зал и компьютеры с интернетом. Работает круглосуточно, санитарный день — последний четверг месяца. Вход по читательскому билету: его оформляют по удостоверению личности и номеру телефона. После 21:00 в библиотеке могут оставаться только взрослые.",
+      "kk": "«Алматы кітапханалары» желісінің орталық кітапханасы. Мұнда оқу залы және интернеті бар компьютерлер бар. Тәулік бойы жұмыс істейді, санитарлық күн — айдың соңғы бейсенбісі. Кіру оқырман билеті бойынша: оны жеке куәлік пен телефон нөмірі арқылы рәсімдейді. 21:00-ден кейін кітапханада тек ересектер қала алады.",
+      "en": "The central library of the Almaty Libraries network, with a reading room and computers with internet access. Open 24/7; closed for cleaning on the last Thursday of the month. Entry with a library card, issued with an ID and a phone number. After 9 pm only adults may stay."
+    },
+    "address": {
+      "ru": "ул. Гоголя, 109, Алматы",
+      "kk": "Гоголь көш., 109, Алматы",
+      "en": "109 Gogol St, Almaty"
+    },
+    "district": {
+      "ru": "Алмалинский район",
+      "kk": "Алмалы ауданы",
+      "en": "Almaly district"
+    },
+    "coordinates": {
+      "lat": 43.25965,
+      "lng": 76.938057
+    },
+    "priceFrom": 0,
+    "priceMeetingRoom": 0,
+    "whatsappNumber": "",
+    "phone": "77273387730",
+    "isFree": true,
+    "photos": [
+      "/places/biblioteka-chekhova.jpg"
+    ],
+    "amenities": [
+      {
+        "ru": "Доступ 24/7",
+        "kk": "Тәулік бойы қолжетімділік",
+        "en": "24/7 Access"
+      },
+      {
+        "ru": "Читальный зал",
+        "kk": "Оқу залы",
+        "en": "Reading room"
+      },
+      {
+        "ru": "Компьютеры с интернетом",
+        "kk": "Интернеті бар компьютерлер",
+        "en": "Computers with internet"
+      }
+    ],
+    "rating": 0
+  },
+  {
+    "id": "17",
+    "slug": "biblioteka-kazakhstanskih-pisatelej",
+    "name": "Библиотека казахстанских писателей",
+    "description": {
+      "ru": "Круглосуточная городская библиотека в 11-м микрорайоне.",
+      "kk": "11-шағын аудандағы тәулік бойы жұмыс істейтін қалалық кітапхана.",
+      "en": "A 24/7 city library in the 11th microdistrict."
+    },
+    "fullDescription": {
+      "ru": "Библиотека сети «Библиотеки Алматы» в 11-м микрорайоне, с читальным залом. Работает круглосуточно, санитарный день — последний четверг месяца. Вход по читательскому билету: его оформляют по удостоверению личности и номеру телефона. После 21:00 в библиотеке могут оставаться только взрослые.",
+      "kk": "11-шағын аудандағы оқу залы бар «Алматы кітапханалары» желісінің кітапханасы. Тәулік бойы жұмыс істейді, санитарлық күн — айдың соңғы бейсенбісі. Кіру оқырман билеті бойынша: оны жеке куәлік пен телефон нөмірі арқылы рәсімдейді. 21:00-ден кейін кітапханада тек ересектер қала алады.",
+      "en": "A library of the Almaty Libraries network in the 11th microdistrict, with a reading room. Open 24/7; closed for cleaning on the last Thursday of the month. Entry with a library card, issued with an ID and a phone number. After 9 pm only adults may stay."
+    },
+    "address": {
+      "ru": "мкр. 11, 37, Алматы",
+      "kk": "11 ш/а, 37, Алматы",
+      "en": "37, 11th microdistrict, Almaty"
+    },
+    "district": {
+      "ru": "Ауэзовский район",
+      "kk": "Әуезов ауданы",
+      "en": "Auezov district"
+    },
+    "coordinates": {
+      "lat": 43.218456,
+      "lng": 76.874805
+    },
+    "priceFrom": 0,
+    "priceMeetingRoom": 0,
+    "whatsappNumber": "",
+    "phone": "77273036377",
+    "isFree": true,
+    "photos": [
+      "/places/biblioteka-kazakhstanskih-pisatelej.jpg"
+    ],
+    "amenities": [
+      {
+        "ru": "Доступ 24/7",
+        "kk": "Тәулік бойы қолжетімділік",
+        "en": "24/7 Access"
+      },
+      {
+        "ru": "Читальный зал",
+        "kk": "Оқу залы",
+        "en": "Reading room"
+      }
+    ],
+    "rating": 0
   }
 ]

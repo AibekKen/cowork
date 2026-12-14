@@ -115,6 +115,8 @@ export default function HomeClient({ initialCoworkings, locale }: HomeClientProp
       result.sort((a, b) => (a.distance || 0) - (b.distance || 0));
     } else if (sortBy === 'cheap') {
       result.sort((a, b) => {
+        // Free places (city libraries) are the cheapest option.
+        if (a.isFree !== b.isFree) return a.isFree ? -1 : 1;
         const pA = Number(a.priceFrom);
         const pB = Number(b.priceFrom);
         const validA = !isNaN(pA) && pA > 0;

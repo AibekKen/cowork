@@ -84,8 +84,8 @@ async function CoworkingTable({
                 {getLocalized(c.address, locale)}
                 <span className="block text-xs text-gray-400">{getLocalized(c.district, locale)}</span>
               </td>
-              <td className="px-4 py-3 whitespace-nowrap font-medium text-gray-900">{price(c.priceFrom, '₸')}</td>
-              <td className="px-4 py-3 whitespace-nowrap font-medium text-gray-900">{price(c.priceMeetingRoom, t('per_hour'))}</td>
+              <td className="px-4 py-3 whitespace-nowrap font-medium text-gray-900">{c.isFree ? t('free') : price(c.priceFrom, '₸')}</td>
+              <td className="px-4 py-3 whitespace-nowrap font-medium text-gray-900">{c.isFree ? '—' : price(c.priceMeetingRoom, t('per_hour'))}</td>
             </tr>
           ))}
         </tbody>

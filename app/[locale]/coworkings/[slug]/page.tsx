@@ -9,6 +9,7 @@ import { getArticlesForCoworking } from '@/utils/articles';
 import coworkingsData from '@/data/coworkings.json';
 import { Coworking, LocalizedString } from '@/types/coworking';
 import WhatsAppButton from '@/components/WhatsAppButton';
+import CallButton from '@/components/CallButton';
 import ClientMap from '@/components/ClientMap';
 
 export async function generateStaticParams() {
@@ -34,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   }
 
   const t = await getTranslations({ locale, namespace: 'Details' });
-  const title = t('title', { name: coworking.name });
+  const title = coworking.isFree ? t('title_free', { name: coworking.name }) : t('title', { name: coworking.name });
   const desc = getLocalized(coworking.description, locale);
 
   return {
@@ -74,9 +75,10 @@ export default async function CoworkingPage({ params }: { params: Promise<{ loca
   const t = await getTranslations({ locale, namespace: 'Details' });
   const relatedArticles = getArticlesForCoworking(coworking.slug, locale).slice(0, 4);
 
-  const jsonLd = {
+  const contactPhone = coworking.phone || coworking.whatsappNumber;
+  const jsonLd: Record<string, unknown> = {
     '@context': 'https://schema.org',
-    '@type': 'LocalBusiness',
+    '@type': coworking.isFree ? 'Library' : 'LocalBusiness',
     name: coworking.name,
     image: coworking.photos,
     description: getLocalized(coworking.description, locale),
@@ -93,8 +95,10 @@ export default async function CoworkingPage({ params }: { params: Promise<{ loca
       longitude: coworking.coordinates.lng,
     },
     url: `https://space.kenzcore.com/${locale}/coworkings/${coworking.slug}`,
-    telephone: `+${coworking.whatsappNumber}`,
-    priceRange: `${coworking.priceFrom} KZT - ${coworking.priceMeetingRoom} KZT`,
+    ...(contactPhone ? { telephone: `+${contactPhone}` } : {}),
+    ...(coworking.isFree
+      ? { isAccessibleForFree: true, openingHours: 'Mo-Su 00:00-23:59' }
+      : { priceRange: `${coworking.priceFrom} KZT - ${coworking.priceMeetingRoom} KZT` }),
   };
 
   return (
@@ -135,7 +139,7 @@ export default async function CoworkingPage({ params }: { params: Promise<{ loca
                   <span className="text-sm font-medium text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full">{t('verified')}</span>
                 </div>
                 <h1 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">
-                  {t('title', { name: coworking.name })}
+                  {coworking.isFree ? t('title_free', { name: coworking.name }) : t('title', { name: coworking.name })}
                 </h1>
                 <p className="text-lg text-gray-600 mb-4 flex items-center gap-2">
                   <MapPin size={20} className="text-gray-400 shrink-0" />
@@ -211,9 +215,17 @@ export default async function CoworkingPage({ params }: { params: Promise<{ loca
                 <h3 className="text-xl font-bold mb-6 pb-4 border-b border-gray-100">{t('tariffs')}</h3>
                 
                 <div className="bg-orange-50/50 border border-orange-100 rounded-xl p-3 mb-6 text-xs text-orange-800">
-                  {t('wa_alert')}
+                  {coworking.isFree ? t('free_note') : t('wa_alert')}
                 </div>
 
+                {coworking.isFree ? (
+                <div className="mb-8">
+                  <div className="flex justify-between items-end mb-1">
+                    <span className="text-gray-600 font-medium">{t('entry')}</span>
+                    <span className="text-xl font-bold text-emerald-600">{t('free')}</span>
+                  </div>
+                </div>
+                ) : (
                 <div className="space-y-6 mb-8">
                   <div>
                     <div className="flex justify-between items-end mb-1">
@@ -240,17 +252,24 @@ export default async function CoworkingPage({ params }: { params: Promise<{ loca
                     <p className="text-xs text-gray-500">{t('meeting_desc')}</p>
                   </div>
                 </div>
+                )}
 
                 <div className="hidden md:block">
-                  <WhatsAppButton 
-                    number={coworking.whatsappNumber}
-                    message={t('wa_message', { name: coworking.name })}
-                    coworkingName={coworking.name}
-                    fullWidth
-                  />
-                  <p className="text-center text-xs text-gray-500 mt-4">
-                    {t('wa_direct')}
-                  </p>
+                  {coworking.whatsappNumber ? (
+                    <>
+                      <WhatsAppButton 
+                        number={coworking.whatsappNumber}
+                        message={t('wa_message', { name: coworking.name })}
+                        coworkingName={coworking.name}
+                        fullWidth
+                      />
+                      <p className="text-center text-xs text-gray-500 mt-4">
+                        {t('wa_direct')}
+                      </p>
+                    </>
+                  ) : coworking.phone ? (
+                    <CallButton phone={coworking.phone} title={t('call')} fullWidth />
+                  ) : null}
                 </div>
               </div>
             </div>
@@ -261,6 +280,12 @@ export default async function CoworkingPage({ params }: { params: Promise<{ loca
 
       {/* Sticky Mobile CTA */}
       <div className="md:hidden fixed bottom-0 left-0 right-0 p-4 bg-white/90 backdrop-blur-md border-t border-gray-200 shadow-[0_-10px_20px_rgba(0,0,0,0.05)] z-40">
+        {coworking.isFree ? (
+        <div className="flex items-center justify-between mb-3 px-1">
+          <p className="text-xs text-gray-500">{t('entry')}</p>
+          <p className="font-bold text-emerald-600">{t('free')}</p>
+        </div>
+        ) : (
         <div className="flex items-center justify-between mb-3 px-1">
           <div>
             <p className="text-xs text-gray-500">{t('day_from')}</p>
@@ -279,13 +304,18 @@ export default async function CoworkingPage({ params }: { params: Promise<{ loca
             )}
           </div>
         </div>
-        <WhatsAppButton 
-          number={coworking.whatsappNumber}
-          message={t('wa_message', { name: coworking.name })}
-          coworkingName={coworking.name}
-          fullWidth
-          className="py-3.5 text-base shadow-emerald-500/25 shadow-lg"
-        />
+        )}
+        {coworking.whatsappNumber ? (
+          <WhatsAppButton 
+            number={coworking.whatsappNumber}
+            message={t('wa_message', { name: coworking.name })}
+            coworkingName={coworking.name}
+            fullWidth
+            className="py-3.5 text-base shadow-emerald-500/25 shadow-lg"
+          />
+        ) : coworking.phone ? (
+          <CallButton phone={coworking.phone} title={t('call')} fullWidth className="py-3.5 text-base shadow-emerald-500/25 shadow-lg" />
+        ) : null}
       </div>
     </>
   );

@@ -61,7 +61,9 @@
     "on_request": "On request",
     "details": "Details",
     "whatsapp": "WhatsApp",
-    "wa_message": "Hello! I found the coworking {name} on Kenzcore Space and would like to know..."
+    "wa_message": "Hello! I found the coworking {name} on Kenzcore Space and would like to know...",
+    "free": "Free",
+    "call": "Call"
   },
   "Details": {
     "verified": "Verified",
@@ -84,7 +86,12 @@
     "wa_message": "Hello! I am interested in the {name} coworking. Could you tell me if there are any free spots for today and if the prices are up to date?",
     "day_from": "Day from",
     "meeting_from": "Meeting room from",
-    "read_also": "Read also"
+    "read_also": "Read also",
+    "free": "Free",
+    "call": "Call",
+    "entry": "Entry",
+    "title_free": "{name}: a free place to work in Almaty",
+    "free_note": "Entry is free with a library card, issued with an ID. Please confirm opening hours and rules by phone."
   },
   "Blog": {
     "index_title": "Articles about coworking in Almaty",
@@ -104,6 +111,7 @@
     "col_meeting": "Meeting room",
     "per_hour": "₸/h",
     "on_request": "On request",
-    "table_empty": "There are no matching coworking spaces in the catalog right now."
+    "table_empty": "There are no matching coworking spaces in the catalog right now.",
+    "free": "Free"
   }
 }

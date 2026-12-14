@@ -19,7 +19,7 @@ export const articles: Article[] = [
     dateModified: '2026-12-14',
     blocks: [
       { type: 'h2', text: 'Цены на коворкинги Алматы' },
-      { type: 'coworkings', sort: 'day' },
+      { type: 'coworkings', filter: { free: false }, sort: 'day' },
       {
         type: 'p',
         text: 'Цены в таблице взяты из нашего каталога и служат ориентиром. Коворкинги меняют тарифы, поэтому перед визитом уточните стоимость и наличие мест у администратора: на странице каждого коворкинга есть кнопка WhatsApp. «По запросу» значит, что цену пространство сообщает только напрямую.',
@@ -48,7 +48,7 @@ export const articles: Article[] = [
       { type: 'h2', text: 'Если нужно что-то конкретное' },
       {
         type: 'p',
-        text: 'Нужна только комната для встречи с клиентом: смотрите [аренду переговорных на час](/blog/arenda-peregovornoy-almaty). Ограниченный бюджет: вот [недорогие коворкинги до 5 000 ₸ в день](/blog/nedorogie-kovorkingi-almaty). Хотите работать рядом с домом: пригодится [список коворкингов по районам](/blog/kovorkingi-almaty-po-rayonam).',
+        text: 'Нужна только комната для встречи с клиентом: смотрите [аренду переговорных на час](/blog/arenda-peregovornoy-almaty). Ограниченный бюджет: вот [недорогие коворкинги до 5 000 ₸ в день](/blog/nedorogie-kovorkingi-almaty). Хотите работать рядом с домом: пригодится [список коворкингов по районам](/blog/kovorkingi-almaty-po-rayonam). А если платить не хочется совсем, посмотрите [бесплатные места для работы в Алматы](/blog/besplatnye-mesta-dlya-raboty-almaty).',
       },
       {
         type: 'cta',
@@ -122,10 +122,14 @@ export const articles: Article[] = [
     dateModified: '2026-12-14',
     blocks: [
       { type: 'h2', text: 'Коворкинги Алматы с доступом 24/7' },
-      { type: 'coworkings', filter: { amenity: 'Доступ 24/7' }, sort: 'day' },
+      { type: 'coworkings', filter: { amenity: 'Доступ 24/7', free: false }, sort: 'day' },
       {
         type: 'p',
         text: 'Уточните у администратора, на каких тарифах действует круглосуточный доступ. В некоторых коворкингах ночью могут пускать только по пропуску или с закреплённым местом.',
+      },
+      {
+        type: 'p',
+        text: 'Ночью можно работать и бесплатно: несколько городских библиотек Алматы открыты круглосуточно. Подробности в статье о [бесплатных местах для работы](/blog/besplatnye-mesta-dlya-raboty-almaty).',
       },
       { type: 'h2', text: 'Что проверить, если работаете ночью' },
       {
@@ -168,7 +172,7 @@ export const articles: Article[] = [
     dateModified: '2026-12-14',
     blocks: [
       { type: 'h2', text: 'Коворкинги Алматы до 5 000 ₸ в день' },
-      { type: 'coworkings', filter: { maxDayPrice: 5000 }, sort: 'day' },
+      { type: 'coworkings', filter: { maxDayPrice: 5000, free: false }, sort: 'day' },
       {
         type: 'p',
         text: 'Цены взяты из каталога и служат ориентиром. Перед визитом уточните у администратора, действует ли тариф и есть ли свободные места.',
@@ -182,6 +186,11 @@ export const articles: Article[] = [
           '**Платите только за нужное.** Если созвонов мало, не переплачивайте за зум-кабины и переговорные.',
           '**Начните с одного дня.** Проверьте место, прежде чем платить за месяц.',
         ],
+      },
+      { type: 'h2', text: 'Если бюджет совсем небольшой' },
+      {
+        type: 'p',
+        text: 'В Алматы есть круглосуточные городские библиотеки, где можно работать бесплатно по читательскому билету. Список с адресами в статье [где бесплатно поработать в Алматы](/blog/besplatnye-mesta-dlya-raboty-almaty).',
       },
       { type: 'h2', text: 'Если бюджет чуть больше' },
       {
@@ -248,7 +257,7 @@ export const articles: Article[] = [
         type: 'p',
         text: 'Частая проблема в коворкинге — созвоны. Зум-кабина решает её: это небольшая закрытая будка, где можно говорить, не мешая соседям. В нашем каталоге они есть здесь:',
       },
-      { type: 'coworkings', filter: { amenity: 'Зум-кабины' }, sort: 'day' },
+      { type: 'coworkings', filter: { amenity: 'Зум-кабины', free: false }, sort: 'day' },
       {
         type: 'p',
         text: 'Хотите сравнить цены всех коворкингов: вот [таблица цен на коворкинги Алматы](/blog/kovorkingi-almaty-ceny). А для разовых встреч подойдёт [переговорная на час](/blog/arenda-peregovornoy-almaty).',
@@ -278,32 +287,89 @@ export const articles: Article[] = [
         type: 'p',
         text: 'Центральный район города. Сюда удобно добираться из разных частей Алматы, а рядом много кафе и деловых центров.',
       },
-      { type: 'coworkings', filter: { district: 'Алмалинский район' }, sort: 'day' },
+      { type: 'coworkings', filter: { district: 'Алмалинский район', free: false }, sort: 'day' },
       { type: 'h2', text: 'Бостандыкский район' },
       {
         type: 'p',
         text: 'Район южнее центра, с проспектами Аль-Фараби и Назарбаева и большими торговыми центрами.',
       },
-      { type: 'coworkings', filter: { district: 'Бостандыкский район' }, sort: 'day' },
+      { type: 'coworkings', filter: { district: 'Бостандыкский район', free: false }, sort: 'day' },
       { type: 'h2', text: 'Медеуский район' },
       {
         type: 'p',
         text: 'Восточная часть центра с проспектом Достык, ближе к горам.',
       },
-      { type: 'coworkings', filter: { district: 'Медеуский район' }, sort: 'day' },
+      { type: 'coworkings', filter: { district: 'Медеуский район', free: false }, sort: 'day' },
       { type: 'h2', text: 'Ауэзовский район' },
       {
         type: 'p',
         text: 'Западная часть города с микрорайонами. Удобно тем, кто живёт на западе Алматы и не хочет ездить в центр.',
       },
-      { type: 'coworkings', filter: { district: 'Ауэзовский район' }, sort: 'day' },
+      { type: 'coworkings', filter: { district: 'Ауэзовский район', free: false }, sort: 'day' },
       {
         type: 'p',
-        text: 'Цены служат ориентиром, актуальную стоимость уточняйте у администратора. Сравнить все коворкинги по цене можно в [таблице цен](/blog/kovorkingi-almaty-ceny).',
+        text: 'Цены служат ориентиром, актуальную стоимость уточняйте у администратора. Сравнить все коворкинги по цене можно в [таблице цен](/blog/kovorkingi-almaty-ceny). Бесплатные круглосуточные библиотеки, в том числе в Алатауском районе, собраны в отдельной статье о [бесплатных местах для работы](/blog/besplatnye-mesta-dlya-raboty-almaty).',
       },
       {
         type: 'cta',
         text: 'На карте каталога кнопка «Рядом» покажет коворкинги, ближайшие к вам.',
+        label: 'Открыть карту',
+        href: '/',
+      },
+    ],
+  },
+  {
+    slug: 'besplatnye-mesta-dlya-raboty-almaty',
+    locale: 'ru',
+    title: 'Где бесплатно поработать в Алматы: библиотеки 24/7 и креативный хаб',
+    description:
+      'Бесплатные места для работы с ноутбуком в Алматы: круглосуточные городские библиотеки и Alatau Creative Hub. Адреса, районы, как попасть и что взять с собой.',
+    h1: 'Где бесплатно поработать в Алматы: круглосуточные библиотеки и креативный хаб',
+    lead:
+      'Работать вне дома можно и без оплаты коворкинга. В Алматы несколько городских библиотек открыты круглосуточно, а Alatau Creative Hub совмещает библиотеку, коворкинг-зону и арт-центр. Мы собрали эти места с адресами и рассказали, как туда попасть.',
+    datePublished: '2026-12-14',
+    dateModified: '2026-12-14',
+    blocks: [
+      { type: 'h2', text: 'Бесплатные места для работы в Алматы' },
+      { type: 'coworkings', filter: { free: true } },
+      {
+        type: 'p',
+        text: 'Все места из таблицы входят в сеть «Библиотеки Алматы» и, по данным официального сайта сети, работают круглосуточно. Часы и правила могут меняться, поэтому перед первым визитом лучше позвонить: телефон есть на странице каждого места.',
+      },
+      { type: 'h2', text: 'Как попасть и что взять с собой' },
+      {
+        type: 'ul',
+        items: [
+          '**Читательский билет.** Вход по билету библиотеки. Его оформляют на месте по удостоверению личности и номеру телефона, так что возьмите документ.',
+          '**Ночью только взрослые.** После 21:00 в библиотеке могут оставаться только совершеннолетние.',
+          '**Санитарный день.** В последний четверг месяца библиотеки закрываются на уборку, в этот день стоит выбрать другое место.',
+          '**Зарядка.** Розетки есть не у каждого стола, поэтому лучше прийти с заряженным ноутбуком.',
+          '**Тишина.** Это библиотека: созваниваться в читальном зале не получится. Для звонков ищите зону для групповой работы или выходите в холл.',
+        ],
+      },
+      { type: 'h2', text: 'Alatau Creative Hub' },
+      {
+        type: 'p',
+        text: '[Alatau Creative Hub](/coworkings/alatau-creative-hub) в микрорайоне Нуркент объединяет библиотеку, коворкинг-зону и арт-центр. Здесь есть столы с розетками и бесплатный интернет. Удобный вариант для жителей Алатауского района и запада города.',
+      },
+      { type: 'h2', text: 'Библиотеки в центре' },
+      {
+        type: 'p',
+        text: 'В Алмалинском районе круглосуточно работают три библиотеки. В [юношеской библиотеке им. Жамбыла](/coworkings/biblioteka-zhambyla) на проспекте Назарбаева есть тихая зона и зона для групповых обсуждений. В [центральной библиотеке им. Чехова](/coworkings/biblioteka-chekhova) на Гоголя есть читальный зал и компьютеры с интернетом. [Библиотека им. Мухтара Ауэзова](/coworkings/biblioteka-auezova) находится на проспекте Абая.',
+      },
+      { type: 'h2', text: 'Библиотеки в других районах' },
+      {
+        type: 'p',
+        text: '[Библиотека на Розыбакиева](/coworkings/biblioteka-rozybakieva) в Бостандыкском районе, рядом с ТРЦ MEGA, предлагает пространства для групповых проектов. [Библиотека казахстанских писателей](/coworkings/biblioteka-kazakhstanskih-pisatelej) находится в 11-м микрорайоне Ауэзовского района.',
+      },
+      { type: 'h2', text: 'Когда лучше выбрать коворкинг' },
+      {
+        type: 'p',
+        text: 'Библиотека хороша для тихой работы и учёбы. Если нужны частые созвоны, переговорная для встречи с клиентом или закреплённое место, удобнее коворкинг. Сравните [цены на коворкинги Алматы](/blog/kovorkingi-almaty-ceny) или посмотрите [недорогие коворкинги до 5 000 ₸ в день](/blog/nedorogie-kovorkingi-almaty). Для работы ночью пригодится [подборка круглосуточных коворкингов](/blog/kruglosutochnye-kovorkingi-almaty).',
+      },
+      {
+        type: 'cta',
+        text: 'Все бесплатные места и коворкинги Алматы на одной карте.',
         label: 'Открыть карту',
         href: '/',
       },
@@ -322,7 +388,7 @@ export const articles: Article[] = [
     dateModified: '2026-12-14',
     blocks: [
       { type: 'h2', text: 'Coworking prices in Almaty' },
-      { type: 'coworkings', sort: 'day' },
+      { type: 'coworkings', filter: { free: false }, sort: 'day' },
       {
         type: 'p',
         text: 'Prices come from our catalog and are a guide only. Spaces change their rates, so confirm the price and free desks with the administrator before you go. "On request" means the space shares its price directly. Prices are in Kazakhstani tenge (₸).',
@@ -332,13 +398,19 @@ export const articles: Article[] = [
         type: 'p',
         text: 'Working with clients in another time zone? These spaces list 24/7 access in our catalog. Ask which plans include night access.',
       },
-      { type: 'coworkings', filter: { amenity: 'Доступ 24/7' }, sort: 'day' },
+      { type: 'coworkings', filter: { amenity: 'Доступ 24/7', free: false }, sort: 'day' },
       { type: 'h2', text: 'Meeting rooms by the hour' },
       {
         type: 'p',
         text: 'For a client meeting or an interview you can rent a meeting room by the hour. Ask about capacity, a screen for presentations and video call equipment.',
       },
       { type: 'coworkings', filter: { meetingRoom: true }, sort: 'meeting' },
+      { type: 'h2', text: 'Free places to work: 24/7 city libraries' },
+      {
+        type: 'p',
+        text: 'On a budget? Several Almaty city libraries are open around the clock, and you can work there for free with a library card. The card is issued with an ID and a phone number. After 9 pm only adults may stay, and each library closes for cleaning on the last Thursday of the month.',
+      },
+      { type: 'coworkings', filter: { free: true } },
       { type: 'h2', text: 'Which area to choose' },
       {
         type: 'ul',
