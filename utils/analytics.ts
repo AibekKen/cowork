@@ -2,7 +2,7 @@ export const METRIKA_ID = 111045873;
 
 declare global {
   interface Window {
-    ym?: (id: number, action: 'reachGoal', goal: string, params?: Record<string, string>) => void;
+    ym?: (id: number, action: 'reachGoal' | 'hit', target: string, params?: Record<string, string>) => void;
   }
 }
 

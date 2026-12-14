@@ -7,6 +7,7 @@ import { routing } from '@/i18n/routing';
 import "../globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import MetrikaPageViews from "@/components/MetrikaPageViews";
 import Script from "next/script";
 
 const inter = Inter({
@@ -74,6 +75,7 @@ export default async function RootLayout({
           <noscript>
             <div><img src="https://mc.yandex.ru/watch/111045873" style={{ position: 'absolute', left: '-9999px' }} alt="" /></div>
           </noscript>
+          <MetrikaPageViews />
           <Header />
           <main className="flex-grow">
             {children}
