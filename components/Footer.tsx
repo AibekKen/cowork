@@ -28,6 +28,9 @@ export default function Footer() {
             <p className="text-gray-500 mb-4 max-w-sm text-sm">
               {t('desc')}
             </p>
+            <Link href="/blog" className="text-emerald-500 text-sm font-medium hover:underline">
+              {t('blog')}
+            </Link>
           </div>
           <div>
             <h4 className="font-bold text-gray-900 mb-4">{t('for_owners_title')}</h4>

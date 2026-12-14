@@ -2,7 +2,8 @@ import HomeClient from '@/components/HomeClient';
 import coworkingsData from '@/data/coworkings.json';
 import { Coworking } from '@/types/coworking';
 import { getTranslations } from 'next-intl/server';
-import { routing } from '@/i18n/routing';
+import { Link, routing } from '@/i18n/routing';
+import { getArticles } from '@/utils/articles';
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -36,6 +37,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'Home' });
   const coworkings = coworkingsData as Coworking[];
+  const articles = getArticles(locale);
 
   return (
     <>
@@ -71,6 +73,20 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           <p>
             {t('seo_p2')}
           </p>
+          {articles.length > 0 && (
+            <>
+              <h3 className="text-xl font-bold text-gray-900 mt-8 mb-3">{t('articles_title')}</h3>
+              <ul className="list-disc pl-5 space-y-2">
+                {articles.map((a) => (
+                  <li key={a.slug}>
+                    <Link href={`/blog/${a.slug}`} className="text-emerald-600 font-medium hover:underline">
+                      {a.h1}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
         </div>
       </section>
     </>

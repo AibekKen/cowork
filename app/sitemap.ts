@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next';
 import coworkingsData from '@/data/coworkings.json';
 import { routing } from '@/i18n/routing';
+import { getAllArticles, getArticles } from '@/utils/articles';
 
 const baseUrl = 'https://space.kenzcore.com';
 
@@ -33,6 +34,30 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.8,
         alternates: { languages: languages(path) },
       });
+    });
+  });
+
+  // Blog: the list page in each language that has articles, and every article
+  // in its own language only (articles are not translated one-to-one).
+  const blogLocales = routing.locales.filter((l) => getArticles(l).length > 0);
+  blogLocales.forEach((locale) => {
+    sitemapUrls.push({
+      url: `${baseUrl}/${locale}/blog`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.7,
+      alternates: {
+        languages: Object.fromEntries(blogLocales.map((l) => [l, `${baseUrl}/${l}/blog`])),
+      },
+    });
+  });
+
+  getAllArticles().forEach((article) => {
+    sitemapUrls.push({
+      url: `${baseUrl}/${article.locale}/blog/${article.slug}`,
+      lastModified: new Date(article.dateModified),
+      changeFrequency: 'monthly',
+      priority: 0.7,
     });
   });
 

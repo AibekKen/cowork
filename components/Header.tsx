@@ -27,7 +27,13 @@ export default function Header() {
             Kenzcore <span className="text-emerald-500">Space</span>
           </span>
         </Link>
+        <Link href="/blog" className="md:hidden text-sm font-medium text-gray-600 hover:text-emerald-600">
+          {t('blog')}
+        </Link>
         <div className="hidden md:flex items-center gap-4">
+          <Link href="/blog" className="text-sm font-medium text-gray-600 hover:text-emerald-600">
+            {t('blog')}
+          </Link>
           <div className="flex bg-gray-100 rounded-full p-1 text-sm font-medium">
             {['ru', 'kk', 'en'].map((l) => (
               <button

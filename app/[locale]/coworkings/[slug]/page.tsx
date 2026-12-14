@@ -3,7 +3,8 @@ import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { MapPin, Wifi, Clock, Star, CheckCircle2, Navigation, Map } from 'lucide-react';
 import { getTranslations } from 'next-intl/server';
-import { routing } from '@/i18n/routing';
+import { Link, routing } from '@/i18n/routing';
+import { getArticlesForCoworking } from '@/utils/articles';
 
 import coworkingsData from '@/data/coworkings.json';
 import { Coworking, LocalizedString } from '@/types/coworking';
@@ -71,6 +72,7 @@ export default async function CoworkingPage({ params }: { params: Promise<{ loca
   }
 
   const t = await getTranslations({ locale, namespace: 'Details' });
+  const relatedArticles = getArticlesForCoworking(coworking.slug, locale).slice(0, 4);
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -186,6 +188,21 @@ export default async function CoworkingPage({ params }: { params: Promise<{ loca
                   </a>
                 </div>
               </div>
+
+              {relatedArticles.length > 0 && (
+                <div className="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-gray-100">
+                  <h2 className="text-2xl font-bold mb-4">{t('read_also')}</h2>
+                  <ul className="space-y-3">
+                    {relatedArticles.map((a) => (
+                      <li key={a.slug}>
+                        <Link href={`/blog/${a.slug}`} className="text-emerald-600 font-medium hover:underline">
+                          {a.h1}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </div>
 
             {/* Sidebar Pricing & CTA */}
