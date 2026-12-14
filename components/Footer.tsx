@@ -2,6 +2,7 @@ import { MapPin } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/routing';
 import Script from 'next/script';
+import LiveInternetCounter from './LiveInternetCounter';
 
 // Aibek's other projects, linked from every page footer.
 const OTHER_PROJECTS = [
@@ -78,10 +79,7 @@ export default function Footer() {
               {/* End ZERO.kz */}
 
               {/* LiveInternet */}
-              <a href="https://www.liveinternet.ru/click" target="_blank" rel="noopener noreferrer">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img id="licntA607" width="88" height="31" style={{border:0}} title="LiveInternet: показано число просмотров за 24 часа, посетителей за 24 часа и за сегодня" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAEALAAAAAABAAEAAAIBTAA7" alt=""/>
-              </a>
+              <LiveInternetCounter />
               {/* End LiveInternet */}
             </div>
           </div>
@@ -105,17 +103,6 @@ export default function Footer() {
               '//c.zero.kz/z.js';
             a.parentNode.insertBefore(s, a);
           })();
-        `
-      }} />
-
-      <Script id="liveinternet-counter" strategy="afterInteractive" dangerouslySetInnerHTML={{
-        __html: `
-          (function(d,s){d.getElementById("licntA607").src=
-          "https://counter.yadro.ru/hit?t14.6;r"+escape(d.referrer)+
-          ((typeof(s)=="undefined")?"":";s"+s.width+"*"+s.height+"*"+
-          (s.colorDepth?s.colorDepth:s.pixelDepth))+";u"+escape(d.URL)+
-          ";h"+escape(d.title.substring(0,150))+";"+Math.random()})
-          (document,screen);
         `
       }} />
     </footer>
