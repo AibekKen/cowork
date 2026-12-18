@@ -14,3 +14,10 @@
 | biblioteka-rozybakieva.jpg | https://almatylibrary.kz/wp-content/uploads/2026/02/rozybakiev_new2.jpg |
 
 Файлы уменьшены примерно до 1200 px по ширине.
+
+## ololo IEC (public/places/ololo-iec-*.jpg)
+
+Фото прислала команда ololo IEC (Курманжан Акиева, ololoMedia) в письме от 30.10.2026
+со ссылкой на папку Google Drive «Для рассылок», с просьбой разместить хаб на портале.
+Исходные файлы: ololoKazGasa-2, ololoAlmaty_ololoKazGasa, ololoKazGasa-49, ololoKazGasa-51,
+ololoIEC_Opening-2, ololoKazGasa-35. Уменьшены до 1600 px по ширине.

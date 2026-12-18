@@ -868,5 +868,103 @@
       }
     ],
     "rating": 0
+  },
+  {
+    "id": "18",
+    "slug": "ololo-iec",
+    "name": "ololo IEC",
+    "description": {
+      "ru": "Новый креативный хаб на первом этаже КазГАСА: open space, офисы для команд, переговорные и конференц-зал на 150 человек.",
+      "kk": "ҚазБСҚА бірінші қабатындағы жаңа креативті хаб: open space, командаларға арналған офистер, келіссөз бөлмелері және 150 адамдық конференц-зал.",
+      "en": "A new creative hub on the ground floor of KazGASA: open space, private team offices, meeting rooms and a conference hall for 150 people."
+    },
+    "fullDescription": {
+      "ru": "ololo IEC — коворкинг и креативный хаб в Алматы, построенный на идеях Deep Work и Serendipity: здесь можно сосредоточиться на работе и при этом знакомиться с людьми и обмениваться идеями. В интерьере — работы художников и элементы, вдохновлённые культурой и архитектурой Алматы. Открытые места от 8 000 ₸ в день, неделя — 35 000 ₸, месяц — от 90 000 ₸ (закреплённый стол — 100 000 ₸). Приватные офисы на 2–8 мест от 300 000 ₸ в месяц. Две переговорные на 10–12 человек (от 12 000 ₸ в час) и конференц-зал на 153 м² до 150 человек с кейтерингом без доплаты. Три звукоизолированные алё-комнаты для созвонов, принт-зона, душ, Deep focus room и персональные локеры. Резидентам — 50% скидка на переговорные и зал, закрытый чат и ивенты ololo. Вход справа от главного входа КазГАСА. Цены указаны с НДС.",
+      "kk": "ololo IEC — Алматыдағы коворкинг және креативті хаб, Deep Work және Serendipity идеяларына негізделген: мұнда жұмысқа бойлап, сонымен бірге адамдармен танысып, идеялармен алмасуға болады. Интерьерде суретшілердің жұмыстары мен Алматы мәдениеті мен сәулетінен шабыт алған элементтер бар. Ашық орындар күніне 8 000 ₸-ден, апта — 35 000 ₸, ай — 90 000 ₸-ден (бекітілген үстел — 100 000 ₸). 2–8 орындық жеке офистер айына 300 000 ₸-ден. 10–12 адамға арналған екі келіссөз бөлмесі (сағатына 12 000 ₸-ден) және 150 адамға дейінгі 153 м² конференц-зал, кейтеринг қосымша ақысыз. Қоңырауларға арналған үш дыбыс өткізбейтін алё-бөлме, принт-аймақ, душ, Deep focus room және жеке локерлер. Резиденттерге келіссөз бөлмелері мен залға 50% жеңілдік, жабық чат және ololo іс-шаралары. Кіреберіс ҚазБСҚА басты кіреберісінің оң жағында. Бағалар ҚҚС-пен көрсетілген.",
+      "en": "ololo IEC is a coworking space and creative hub in Almaty built around Deep Work and Serendipity: a place to focus on your work while meeting people and sharing ideas. The interior features works by artists and elements inspired by Almaty's culture and architecture. Open-space desks from 8,000 ₸ a day, 35,000 ₸ a week, from 90,000 ₸ a month (fixed desk 100,000 ₸). Private offices for 2–8 people from 300,000 ₸ a month. Two meeting rooms for 10–12 people (from 12,000 ₸ an hour) and a 153 m² conference hall for up to 150 people with catering included at no extra charge. Three soundproof call booths, a print zone, a shower, a Deep focus room and personal lockers. Residents get 50% off meeting rooms and the hall, a private chat and ololo events. The entrance is to the right of the KazGASA main entrance. Prices include VAT."
+    },
+    "address": {
+      "ru": "ул. Рыскулбекова, 28, Алматы",
+      "kk": "Рысқұлбеков көш., 28, Алматы",
+      "en": "28 Ryskulbekov St, Almaty"
+    },
+    "district": {
+      "ru": "Бостандыкский район",
+      "kk": "Бостандық ауданы",
+      "en": "Bostandyk district"
+    },
+    "coordinates": {
+      "lat": 43.2048,
+      "lng": 76.8744
+    },
+    "priceFrom": 8000,
+    "priceMeetingRoom": 12000,
+    "whatsappNumber": "77772929210",
+    "photos": [
+      "/places/ololo-iec-1.jpg",
+      "/places/ololo-iec-2.jpg",
+      "/places/ololo-iec-3.jpg",
+      "/places/ololo-iec-4.jpg",
+      "/places/ololo-iec-5.jpg",
+      "/places/ololo-iec-6.jpg"
+    ],
+    "amenities": [
+      {
+        "ru": "Доступ 24/7",
+        "kk": "Тәулік бойы қолжетімділік",
+        "en": "24/7 Access"
+      },
+      {
+        "ru": "Wi-Fi",
+        "kk": "Wi-Fi",
+        "en": "Wi-Fi"
+      },
+      {
+        "ru": "Безлимитный кофе и чай",
+        "kk": "Шектеусіз кофе мен шай",
+        "en": "Unlimited coffee and tea"
+      },
+      {
+        "ru": "Переговорная",
+        "kk": "Келіссөз бөлмесі",
+        "en": "Meeting room"
+      },
+      {
+        "ru": "Конференц-зал до 150 человек",
+        "kk": "150 адамға дейінгі конференц-зал",
+        "en": "Conference hall for up to 150"
+      },
+      {
+        "ru": "Приватные офисы",
+        "kk": "Жеке офистер",
+        "en": "Private offices"
+      },
+      {
+        "ru": "Алё-румы для созвонов",
+        "kk": "Қоңырауларға арналған алё-бөлмелер",
+        "en": "Call booths"
+      },
+      {
+        "ru": "Принт-зона",
+        "kk": "Принт-аймақ",
+        "en": "Print zone"
+      },
+      {
+        "ru": "Душ",
+        "kk": "Душ",
+        "en": "Shower"
+      },
+      {
+        "ru": "Deep focus room",
+        "kk": "Deep focus room",
+        "en": "Deep focus room"
+      },
+      {
+        "ru": "Персональные локеры",
+        "kk": "Жеке локерлер",
+        "en": "Personal lockers"
+      }
+    ],
+    "rating": 0
   }
 ]
