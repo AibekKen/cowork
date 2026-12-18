@@ -14,7 +14,7 @@ interface WhatsAppButtonProps {
 
 export default function WhatsAppButton({ 
   number, 
-  message = "Здравствуйте! Я нашел ваш коворкинг на Kenzcore Space и хотел бы узнать...",
+  message = "Здравствуйте! Я нашел ваш коворкинг на Kenzcore Space (https://space.kenzcore.com) и хотел бы узнать...",
   className = "",
   fullWidth = false,
   title = "WhatsApp",
