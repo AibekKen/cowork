@@ -22,7 +22,6 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Коворкинги Алматы 2026 — Каталог, Цены и Заказ в WhatsApp | Kenzcore Space",
     description: "Сравните все коворкинги и переговорные комнаты в Алматы. Актуальные цены от 3 000 ₸/день, адреса, фото и удобства. Бронирование и связь напрямую через WhatsApp.",
-    url: 'https://space.kenzcore.com',
     siteName: 'Kenzcore Space',
     images: [
       {
