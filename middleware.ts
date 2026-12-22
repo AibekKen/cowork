@@ -7,18 +7,18 @@ const handleI18n = createMiddleware(routing);
 export default function middleware(request: NextRequest) {
   const response = handleI18n(request);
 
-  // next-intl sends "/" to the visitor's locale with a temporary 307. Google then
-  // keeps "/" as the canonical of the Russian home page, so "/ru" is reported as
-  // a duplicate and stays out of the index. When "/" resolves to the default
-  // locale (crawlers send no Accept-Language, so they always land here), answer
-  // with a permanent 308 instead. Visitors whose browser prefers kk or en still
-  // get the temporary redirect to their own language.
-  if (request.nextUrl.pathname === '/' && response.status === 307) {
+  // next-intl sends unprefixed URLs ("/", "/coworkings/city-hub", ...) to the
+  // visitor's locale with a temporary 307. Google then keeps the unprefixed URL
+  // as the canonical and reports the /ru page (the one in the sitemap, with its
+  // own canonical) as a duplicate. When the redirect goes to the default locale
+  // (crawlers send no Accept-Language, so they always land here), answer with a
+  // permanent 308 instead. Visitors whose browser prefers kk or en still get the
+  // temporary redirect to their own language.
+  if (response.status === 307) {
     const location = response.headers.get('location');
-    if (
-      location &&
-      new URL(location, request.url).pathname === `/${routing.defaultLocale}`
-    ) {
+    const { pathname } = request.nextUrl;
+    const target = `/${routing.defaultLocale}${pathname === '/' ? '' : pathname}`;
+    if (location && new URL(location, request.url).pathname === target) {
       return new NextResponse(null, { status: 308, headers: response.headers });
     }
   }
